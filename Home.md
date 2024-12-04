@@ -1,0 +1,1 @@
+![schema](https://github.com/bodhimalik20/images/blob/main/schema_pico.png)
